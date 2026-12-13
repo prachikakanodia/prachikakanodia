@@ -13,7 +13,7 @@
 
 <h3>JK Lakshmipat University</h3>
 <p> <b>B.Tech Computer Science Engineering</b> <i>(June' 2019 - June' 2023)</i> <br/>
-  <b>CGPA</b>: 8.708/10 <br/>
+  <b>CGPA</b>: 8.78/10 <br/>
   <b>Academic Representative</b> and <b>Coursera Ambassador</b>
 </p>
 
