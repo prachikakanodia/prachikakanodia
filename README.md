@@ -5,7 +5,7 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px" height="35px">, I am Prachika Kanodia</h1>
 
 - 👩‍💻 I'm currently working at **Chargebee**, building payment gateway and enterprise integrations (Java, Spring Boot, webhooks, AWS)
-- 🌱 I'm currently exploring: Agentic AI, RAG pipelines and AI-assisted development
+- 🌱 I'm currently exploring: Agentic AI development
 - 👀 I'm looking to collaborate on: backend systems, API design and AI-powered products
 - 📫 How to reach me: <a href="mailto:prachikakanodia2507@gmail.com">prachikakanodia2507@gmail.com</a>
 
