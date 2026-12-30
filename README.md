@@ -47,6 +47,12 @@
   - Owned key modules of the RUNA application from design to deployment.<br/>
   - Tuned Hadoop batch jobs that process impressions and clicks, making them 30% more efficient.<br/>
   - Added JUnit tests across services, reducing production defects.
+
+  # 🚀 Projects
+
+- <b><u><a href="https://www.sunnom.in/">Sunnom | Companionship and Growth App</a></u></b> <i>(October' 2026)</i><br/>
+  <b>Skillset:</b> Python, FastAPI, Voice AI Agent, Agentic AI, NodeJS, PostgreSQL, Redis, Docker, ReactJS<br/>
+  - Designed and developed Sunnom application features, an end-to-end companionship platform leveraging Agentic AI, LLMs, and RAG pipelines for personalized, context-aware support.
  
 # :page_with_curl: Certificates
  <ul>
