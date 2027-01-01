@@ -1,5 +1,3 @@
-<p align="center"><img src="profile.png" width="180" alt="Prachika Kanodia"/></p>
-
 <h1 align="center">Prachika Kanodia</h1>
 
 <p align="center"><b>Building robust and secure systems with AI.</b></p>
