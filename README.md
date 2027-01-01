@@ -41,9 +41,6 @@ An end-to-end companionship platform that uses agentic AI, LLMs and RAG pipeline
 
 `Python` `FastAPI` `Voice AI agent` `LLMs` `RAG` `Node.js` `React` `PostgreSQL` `Redis` `Docker`
 
-**[Docker images](https://hub.docker.com/u/pk2507) and Ansible roles**<br/>
-5 container images published on Docker Hub and 4 reusable roles on Ansible Galaxy, with 20+ downloads.
-
 ## Skills
 
 | Area | What I use |
@@ -65,6 +62,7 @@ CPI 8.19/10.
 
 - Consistent **Honors List Appreciation** at JK Lakshmipat University.
 - Selected for the **Non-Degree Student Exchange Program** at IIT Gandhinagar.
+- Published **5 images on [Docker Hub](https://hub.docker.com/u/pk2507)** and **4 roles on Ansible Galaxy**, with 20+ downloads.
 - Nominated to present a **research paper on SDGs** at the International Conference on Innovation in Technology.
 
 <details>
