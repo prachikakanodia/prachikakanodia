@@ -1,13 +1,20 @@
-<a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png" height="175px"/></a>
+<p align="center"><img src="profile.png" width="180" alt="Prachika Kanodia"/></p>
 
-  
+<h1 align="center">Prachika Kanodia</h1>
 
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px" height="35px">, I am Prachika Kanodia</h1>
+<p align="center"><b>Building robust and secure systems with AI.</b></p>
 
-- 👩‍💻 I'm currently working at **Chargebee**, building payment gateway and enterprise integrations (Java, Spring Boot, webhooks, AWS)
-- 🌱 I'm currently exploring: Agentic AI development
-- 👀 I'm looking to collaborate on: backend systems, API design and AI-powered products
-- 📫 How to reach me: <a href="mailto:prachikakanodia2507@gmail.com">prachikakanodia2507@gmail.com</a>
+<p align="center">
+  <a href="https://prachikakanodia.github.io/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/prachika-kanodia-696549198/">LinkedIn</a> ·
+  <a href="mailto:prachikakanodia2507@gmail.com">Email</a>
+</p>
+
+- 👩‍💻 Software Developer at **Chargebee** with 3+ years of experience, including **Rakuten**
+- 🛠️ I design, ship and own production systems that run at 50k+ transactions a day (Java, Spring Boot, microservices, AWS)
+- 🤖 I build with AI every day: agentic AI, LLMs, RAG pipelines and AI-assisted development
+- 🌐 See my work at <a href="https://prachikakanodia.github.io/">prachikakanodia.github.io</a>
+- 📫 Reach me at <a href="mailto:prachikakanodia2507@gmail.com">prachikakanodia2507@gmail.com</a>
 
 # :woman_student: Education
 
@@ -24,9 +31,10 @@
 
 # :link: Profile Links
 <ul>
+<li><b><a href="https://prachikakanodia.github.io/">Portfolio</a></b>
 <li><b><a href="https://www.linkedin.com/in/prachika-kanodia-696549198/">LinkedIn</a></b>
 <li><b><a href="https://www.codechef.com/users/prachika_2507">CodeChef</a></b>
-<li><b><a href="https://leetcode.com/u/prachika_2507/">LeetCode</b>
+<li><b><a href="https://leetcode.com/u/prachika_2507/">LeetCode</a></b>
   <li><b><a href="https://www.geeksforgeeks.org/user/prachikakanodia/">GeeksforGeeks</a></b>
 </ul>
   
@@ -71,7 +79,7 @@
  # :trophy: Achievements
   <ul>
     <li>Consistent <b>Honors List Appreciation</b> at JK Lakshmipat University <b>(8+ CGPA).</b></li>
-    <li>Published 5 images on <a href="https://hub.docker.com/u/pk2507">Docker Hub</a> and 4 roles on <a href="https://galaxy.ansible.com/my-content/namespaces">Ansible Galaxy</a> having 20+ downloads.</li>
+    <li>Published 5 images on <a href="https://hub.docker.com/u/pk2507">Docker Hub</a> and 4 roles on Ansible Galaxy having 20+ downloads.</li>
     <li>Selected for <b>Non-Degree Student Exchange program</b> at IITGN for 6th Semester <b>(8.19/10 CPI).</b></li>
     <li>Nominated to present <b>Research paper on SDGs 19</b> at International Conference on Innovation in Technology.</li>
   </ul>
