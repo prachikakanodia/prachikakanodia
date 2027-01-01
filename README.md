@@ -46,7 +46,7 @@ An end-to-end companionship platform that uses agentic AI, LLMs and RAG pipeline
 
 ## Skills
 
-| | |
+| Area | What I use |
 | --- | --- |
 | **AI** | Agentic AI, LLMs, RAG pipelines, Voice AI agents, AI-assisted development (Copilot, Cursor, Claude) |
 | **Languages** | Java, Python, JavaScript, Apex, SQL |
