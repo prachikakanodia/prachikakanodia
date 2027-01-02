@@ -8,11 +8,11 @@
   <a href="mailto:prachikakanodia2507@gmail.com">Email</a>
 </p>
 
-Software Developer at **Chargebee** with 3+ years of experience across Chargebee and Rakuten. I design, ship and own production systems that run at 50k+ transactions a day, and I build with AI every day.
+Software Engineer at **Chargebee** with 3+ years of experience across Chargebee and Rakuten. I design, ship and own production systems that run at 50k+ transactions a day, and I build with AI every day.
 
 ## Experience
 
-### Chargebee · Software Developer
+### Chargebee · Software Engineer
 *September 2024 – Present · Bangalore*
 
 - Owned the Steam payment flow for Jagex end to end (checkout, webhooks, reconciliation jobs) at **50k+ transactions a day**, and raised checkout conversion by **30%**.
@@ -62,7 +62,7 @@ CPI 8.19/10.
 
 - Consistent **Honors List Appreciation** at JK Lakshmipat University.
 - Selected for the **Non-Degree Student Exchange Program** at IIT Gandhinagar.
-- Published **5 images on [Docker Hub](https://hub.docker.com/u/pk2507)** and **4 roles on Ansible Galaxy**, with 20+ downloads.
+- Published **5 images on [Docker Hub](https://hub.docker.com/u/pk2507)** and **4 roles on [Ansible Galaxy](https://galaxy.ansible.com/ui/standalone/namespaces/5578/)**, with 20+ downloads.
 - Nominated to present a **research paper on SDGs** at the International Conference on Innovation in Technology.
 
 <details>
